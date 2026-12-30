@@ -1,21 +1,10 @@
-# Warehouse Inventory Replenishment Management System
+# Warehouse Inventory Management
 
-A MySQL relational database project designed for **CSCI 503 - Database Concepts** to manage warehouse suppliers, products, inventory levels, and purchase orders.
+A MySQL relational database project for managing warehouse suppliers, products, inventory levels, and purchase orders.
 
-## Database Schema
+## Repository Contents
+- `Warehouseinventory.sql` — Database schema, seed data, views, indexes, and queries
+- `Data Dictionary .docx` — Full table and attribute documentation ([Download](./Data%20Dictionary%20.docx))
 
-The database (`WarehouseInventoryDB`) consists of 5 normalized tables:
-- `Suppliers` — Supplier contact details (unique `Email`)
-- `Products` — Product catalog, category, unit cost, and supplier reference
-- `Inventory` — Current stock levels, reorder thresholds, and last updated timestamps
-- `Purchase_Orders` — Purchase order headers with constrained `Order_Status`
-- `Purchase_Order_Details` — Order line items linking purchase orders to products
-
-## Files in This Repository
-
-- `warehouse_inventory.sql` — Schema, seed data, views, indexes, and reporting queries
-- `Data Dictionary.docx` — Table and attribute definitions
-
-## Note on Role Management
-
-The role creation/grant statements in `warehouse_inventory.sql` are optional examples and require administrative privileges in MySQL.
+## Note
+The `CREATE ROLE` / `GRANT` statements at the end of the SQL script are optional examples and may require administrative privileges in MySQL.
